@@ -16,11 +16,11 @@ pivot.
 
 - **Profile** (pseudonymous): birth year, sex at birth, time zone, reminder style,
   two consent switches. Never a name or email.
-- **Catalog** (`PillBuddy/Catalog/medications.json`): 179 medications. Six
-  featured ones have custom animations (combined and progestin-only pills,
-  isotretinoin, atorvastatin, lisinopril, metformin); 109 carry full lessons
-  (how it works, how to take it, missed-dose rules, red flags, boxed warnings,
-  quiz); the rest have class, default dose, timing and food rules. Every entry
+- **Catalog** (`PillBuddy/Catalog/medications.json`): 279 medications, every
+  one with a full lesson (how it works, how to take it, missed-dose rules, red
+  flags, boxed warnings, quiz) plus class, default dose, timing and food rules.
+  Six featured ones have custom animations (combined and progestin-only pills,
+  isotretinoin, atorvastatin, lisinopril, metformin). Every entry
   is checked by `Scripts/validate_catalog.py`, because the app decodes the file
   all-or-nothing.
 - **Schedules**: every day at set times, blister packs, once a week on a chosen
@@ -82,7 +82,7 @@ PillBuddy.xcodeproj/          project (objectVersion 77, synced folder)
 PillBuddy/
   PillBuddyApp.swift          entry point, root + tab bar, analytics session events
   Theme.swift                 colours, per-medication colour sets, button styles, card modifier
-  Catalog/medications.json    179 medications; validate with Scripts/validate_catalog.py
+  Catalog/medications.json    279 medications; validate with Scripts/validate_catalog.py
   Models/Catalog.swift        catalog loading and search (typed or spoken)
   Models/Medication.swift     profile, medication, dose slots and states
   Models/PipStore.swift       pack types (21+7, 24+4, 21-day, 91-day, mini pill, Slynd), dose log, pack maths, streaks
